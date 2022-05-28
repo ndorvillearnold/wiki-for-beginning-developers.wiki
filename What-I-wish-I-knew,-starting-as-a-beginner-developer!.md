@@ -46,5 +46,5 @@ LINKS I wish I had as a beginning developer!
 
 
 
-VERSION CONTROL
+# VERSION CONTROL
 * [GitHub](https://github.com/)
