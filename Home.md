@@ -34,4 +34,4 @@ https://codepen.io/
 
 
 VERSION CONTROL
-[GitHub](https://github.com/)
+* [GitHub](https://github.com/)
