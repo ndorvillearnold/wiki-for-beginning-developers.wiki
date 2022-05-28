@@ -1,9 +1,10 @@
 LINKS I wish I had as a beginning developer!
 
+Look up everything on MDN FIRST  :-) 
 
 # CHEAT SHEETS FOR DIFFERENT PROGRAMMING LANGUAGES 
 
-[cheat sheet](https://overapi.com)
+* [cheat sheet](https://overapi.com)
 
 
 
@@ -30,12 +31,16 @@ LINKS I wish I had as a beginning developer!
 
 * [glitch](https://glitch.com/)
 
-# LEARNING JAVASCRIPT
+# JAVASCRIPT
 * [code academy](https://www.codecademy.com)
 *[Learning JS]( https://www.tutorialrepublic.com/javascript-tutorial/javascript-events.php)
+* [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
 # NODE
-[node cheat sheet](https://overapi.com/nodejs)
+* [node cheat sheet](https://overapi.com/nodejs)
+* [Node  Express and MongoDB](https://zellwk.com/blog/crud-express-mongodb/)
+
+
 
 ## NODE CRASH COURSE
 * [Node crash course](https://www.youtube.com/watch?v=fBNz5xF-Kx4)
