@@ -7,12 +7,12 @@ LINKS I wish I had as a beginning developer!
 
 
 
-CSS SHEET CHEAT
+# CSS SHEET CHEAT
 * [css](https://overapi.com/css)
 
 # DEVELOPER TOOLS  - sharing code
 * https://codeshare.io/mpxnZ4
-https://codepen.io/
+* https://codepen.io/
 
 # CODING GAMES 
 
