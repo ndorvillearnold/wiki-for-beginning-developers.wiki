@@ -5,6 +5,7 @@ Look up everything on MDN FIRST  :-)
 # CHEAT SHEETS FOR DIFFERENT PROGRAMMING LANGUAGES 
 
 * [cheat sheet](https://overapi.com)
+Feel free to click around! 
 
 
 
