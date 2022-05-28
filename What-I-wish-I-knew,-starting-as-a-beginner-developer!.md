@@ -30,11 +30,17 @@ LINKS I wish I had as a beginning developer!
 
 * [glitch](https://glitch.com/)
 
+# LEARNING JAVASCRIPT
+* [code academy](https://www.codecademy.com)
+*[Learning JS]( https://www.tutorialrepublic.com/javascript-tutorial/javascript-events.php)
+
 # NODE
 [node cheat sheet](https://overapi.com/nodejs)
 
 ## NODE CRASH COURSE
 * [Node crash course](https://www.youtube.com/watch?v=fBNz5xF-Kx4)
+* [Study JS](https://www.studytonight.com/javascript/javascript-default-parameters)
+* [w3Schools](https://www.w3schools.com/js/default.asp)
 
 
 # PRODUCTIVITY
