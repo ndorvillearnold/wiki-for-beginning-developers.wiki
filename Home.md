@@ -1,7 +1,7 @@
 LINKS I wish I had as a beginning developer!
 
 
-# DIFFERENT PROGRAMMING LANGUAGE CHEAT SHEETS
+# CHEAT SHEETS FOR DIFFERENT PROGRAMMING LANGUAGES 
 
 [cheat sheet](https://overapi.com)
 
@@ -14,6 +14,10 @@ CSS SHEET CHEAT
 * https://codeshare.io/mpxnZ4
 https://codepen.io/
 
+CODING GAMES 
+
+* [coding games](https://www.codingame.com/start)
+[flex froggy](https://flexboxfroggy.com/)
 
 # DESIGN
 * [figma](https://www.figma.com/)
